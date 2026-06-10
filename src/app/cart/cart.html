@@ -1,0 +1,19 @@
+<p>cart works!</p>
+
+<div class="cart-container">
+  @for (item of cartItems; track item.product?.id) {
+    <div class="cart-item">
+      <img [src]="item.product?.image" />
+
+      <div>
+        <h3>{{ item.product?.name }}</h3>
+
+        <p>Quantity: {{ item.quantity }}</p>
+
+        <p>Price: {{ item.product?.price }} $</p>
+
+        <p>Total:</p>
+      </div>
+    </div>
+  }
+</div>

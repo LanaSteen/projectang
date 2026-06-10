@@ -1,0 +1,14 @@
+nav {
+  display: flex;
+  gap: 2rem;
+}
+
+a {
+  text-decoration: none;
+  color: cadetblue;
+  font-weight: 600;
+}
+
+.active {
+  color: orange;
+}
